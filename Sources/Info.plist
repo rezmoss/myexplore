@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>MyExplore</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Keeps recording the areas you explore while the app runs in the background, so your map fills in as you walk or drive.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Shows and records which areas you have explored on the map.</string>
+	<key>NSMotionUsageDescription</key>
+	<string>Detects when you start and stop moving so tracking can stay accurate while saving battery when you are still.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Take photos and videos of places you explore and attach them to that spot on your map.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Records sound when you capture a video of a place you explore.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Saves your photos and videos to your normal Photos library and shows them on the map. The app stores only a link, never a copy.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Saves photos and videos you capture into your Photos library.</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>location</string>
+	</array>
+	<key>UILaunchScreen</key>
+	<dict/>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+</dict>
+</plist>

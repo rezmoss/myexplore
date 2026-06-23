@@ -1,0 +1,68 @@
+name: MyExplore
+options:
+  bundleIdPrefix: net.cloudaid
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    # Set your Apple Developer Team in Xcode > Signing & Capabilities,
+    # or paste your 10-char Team ID here:
+    # DEVELOPMENT_TEAM: "XXXXXXXXXX"
+
+targets:
+  MyExplore:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: net.cloudaid.myexplore.rez
+        DEVELOPMENT_TEAM: "2S7AZ9GKD3"
+        CODE_SIGN_STYLE: Automatic
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1"            # iPhone only
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        OTHER_LDFLAGS: "-lsqlite3"
+        INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: YES
+    info:
+      path: Sources/Info.plist
+      properties:
+        CFBundleDisplayName: MyExplore
+        UILaunchScreen: {}
+        UIBackgroundModes:
+          - location
+        NSLocationWhenInUseUsageDescription: >-
+          Shows and records which areas you have explored on the map.
+        NSMotionUsageDescription: >-
+          Detects when you start and stop moving so tracking can stay accurate
+          while saving battery when you are still.
+        NSCameraUsageDescription: >-
+          Take photos and videos of places you explore and attach them to that
+          spot on your map.
+        NSMicrophoneUsageDescription: >-
+          Records sound when you capture a video of a place you explore.
+        NSPhotoLibraryUsageDescription: >-
+          Saves your photos and videos to your normal Photos library and shows
+          them on the map. The app stores only a link, never a copy.
+        NSPhotoLibraryAddUsageDescription: >-
+          Saves photos and videos you capture into your Photos library.
+        NSLocationAlwaysAndWhenInUseUsageDescription: >-
+          Keeps recording the areas you explore while the app runs in the
+          background, so your map fills in as you walk or drive.
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+
+schemes:
+  MyExplore:
+    build:
+      targets:
+        MyExplore: all
+    run:
+      config: Debug
+    archive:
+      config: Release
